@@ -1,6 +1,6 @@
 # univariate-timeseries-arma-arima-analysis
 Exploratory analysis, ACF/PACF diagnostics, Ljung-Box testing, and ARIMA / MA vs. ARMA model comparison.
-# Univariate Time Series Analysis of Daily Stock Market Returns (CRSP Value-Weighted Index)
+# Univariate Time Series Analysis of Daily Stock Market Returns (CRSP Value-Weighted Index) 
 
 ## Overview
 This project performs exploratory analysis, autocorrelation testing, linear time series modeling, and residual diagnostics on **`vw`**, the daily simple returns of the value-weighted stock market index (`d.ibmvwew6202` dataset, 10,000+ trading days). Using **R**, candidate **AR**, **MA**, and **ARMA** specifications are estimated via Maximum Likelihood and compared using AIC and Ljung-Box white-noise diagnostics.
